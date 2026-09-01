@@ -19,6 +19,8 @@ const onSnapshotDoc: {{entityInterface}}OnSnapshotDocService<EntityGet<{{entityI
             id: docSnap.id,
           } as EntityServerGet<{{entityInterface}}>, docSnap.metadata)) as EntityGet<{{entityInterface}}>,
         );
+      } else {
+        onError?.({ name: 'FirestoreError',code: 'not-found', message: `Document "${id}" was not found` });
       }
     },
     onError
