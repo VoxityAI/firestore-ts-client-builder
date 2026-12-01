@@ -1,0 +1,15 @@
+id: builder
+type: domain
+title: Builder
+status: active
+purpose: The generator library (@voxityai/firestore-ts-client-builder) that turns Firestore metadata into typed client and admin data layers.
+inBounds:
+  - Metadata types
+  - createClientDataLayer / createAdminDataLayer
+  - Code generation and templates (including hooks like useSnapshotDoc)
+  - Generated file output
+outBounds:
+  - Demo app
+  - Seeding scripts
+createdAt: 2026-12-01T15:01:24Z
+updatedAt: 2026-12-01T15:01:24Z

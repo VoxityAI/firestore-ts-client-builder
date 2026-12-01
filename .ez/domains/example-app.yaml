@@ -1,0 +1,13 @@
+id: example-app
+type: domain
+title: Example app
+status: active
+purpose: react-app-example, the React app that uses the generated client data layer.
+inBounds:
+  - Example components
+  - Generated data/ it uses
+  - Example app tests
+outBounds:
+  - Generator internals
+createdAt: 2026-12-01T15:01:24Z
+updatedAt: 2026-12-01T15:01:24Z

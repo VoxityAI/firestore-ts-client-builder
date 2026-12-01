@@ -1,0 +1,12 @@
+id: server-scripts
+type: domain
+title: Server scripts
+status: active
+purpose: Admin-side scripts and tests that run against the generated admin data layer.
+inBounds:
+  - generateData.ts
+  - Admin data layer tests
+outBounds:
+  - Client and React code
+createdAt: 2026-12-01T15:01:24Z
+updatedAt: 2026-12-01T15:01:24Z

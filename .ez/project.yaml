@@ -1,0 +1,5 @@
+schemaVersion: 1
+about: A TypeScript code generator that turns a Firestore data-model metadata definition into a typed, ready-to-use client data layer (with React hooks and server scripts) for Firestore apps.
+hasUserSurface: false
+impeccableInitializedAt: null
+updatedAt: 2026-12-01T15:00:19Z
